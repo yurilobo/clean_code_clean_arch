@@ -1,0 +1,71 @@
+Comandos utilizado na montagem do ambiente:
+
+
+
+Inicializar projeto
+
+
+
+yarn init -y
+
+
+
+Caso o yarn não exista, execute: npm install -g yarn
+
+
+
+Instalar dependências
+
+
+
+yarn add @types/express express @types/jest jest nodemon pg-promise ts-jest ts-node typescript axios
+
+
+
+Criar pastas
+
+
+
+src
+
+test
+
+
+
+Inicializar TypeScript
+
+
+
+npx tsc --init
+
+
+
+Modificar tsconfig.json
+
+
+
+adicionar "include": ["src", "test"]
+
+
+
+Inicializar ts-jest
+
+
+
+npx ts-jest config:init
+
+
+
+Testar o jest
+
+
+
+npx jest
+
+
+docker build -t ccca-backend docker
+docker image ls
+docker run ccca-backend - nao vai funcionar pq nao tem nada rodando
+docker run -it ccca-backend bash -use exit para sair- comando para entrar de forma interativa no terminal
+
+colocar os arquivos no json e coloca para rodar
